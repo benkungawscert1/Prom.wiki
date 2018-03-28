@@ -1,3 +1,8 @@
 Welcome to the Prom wiki!
-# Prometheus
-[10.16.1.98](http://10.16.1.98:9090)
+# Prom
+[Promgen](http://10.16.1.98)
+[Prometheus](http://10.16.1.98:9090)
+[Promgen](http://10.16.1.98:9093)
+[Grafana](http://10.16.1.98:3000)
+
+
