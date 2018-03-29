@@ -15,6 +15,8 @@ Welcome to the Prom wiki!
   
 <br>[Prometheus](http://10.16.1.100:9090)
 <br>[Promgen](http://10.16.1.100:9093)
-<br>[Grafana](http://10.16.1.100:3000) 
+
+# Prom 10.16.1.113 （測試用）
+<br>[Grafana](http://10.16.1.113:3000) 
 
 
