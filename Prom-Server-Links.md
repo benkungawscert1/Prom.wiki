@@ -10,8 +10,8 @@ Welcome to the Prom wiki!
 <br>[Promgen](http://10.16.1.101:9093)
 <br>[Grafana](http://10.16.1.101:3000)
 # Prom 10.16.1.100（測試用：容器安裝）
-<br>[Promgen](http://10.16.1.100:8000) docker-run
-<br>[Promgen](http://10.16.1.100:8001) docker-compose
+<br>[Promgen v0.27 埠：8000](http://10.16.1.100:8000) docker-run
+<br>[Promgen v0.27 埠：8001](http://10.16.1.100:8001) docker-compose
   
 <br>[Prometheus](http://10.16.1.100:9090)
 <br>[Promgen](http://10.16.1.100:9093)
