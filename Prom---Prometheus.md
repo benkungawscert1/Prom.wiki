@@ -1,2 +1,2 @@
 [Prometheus Release](https://github.com/prometheus/prometheus/releases)
-* [2.2.1.linux-amd64.tar.gz](https://github.com/prometheus/prometheus/releases/download/v2.2.1/prometheus-2.2.1.linux-amd64.tar.gz)
+* [2.2.1 / 2018-03-13 2.2.1.linux-amd64.tar.gz](https://github.com/prometheus/prometheus/releases/download/v2.2.1/prometheus-2.2.1.linux-amd64.tar.gz)
