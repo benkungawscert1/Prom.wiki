@@ -1,6 +1,6 @@
 Welcome to the Prom wiki!
 # Prom 10.16.1.98 （公用）
-<br>[Promgen v0.27](http://10.16.1.98) 
+[Promgen v0.27](http://10.16.1.98) 
 <br>[Prometheus](http://10.16.1.98:9090)
 <br>[Promgen](http://10.16.1.98:9093)
 <br>[Grafana](http://10.16.1.98:3000)
@@ -10,13 +10,12 @@ Welcome to the Prom wiki!
 <br>[Promgen](http://10.16.1.101:9093)
 <br>[Grafana](http://10.16.1.101:3000)
 # Prom 10.16.1.100（測試用：容器安裝）
-<br>[Promgen v0.27 埠：8000](http://10.16.1.100:8000) docker-run
+[Promgen v0.27 埠：8000](http://10.16.1.100:8000) docker-run
 <br>[Promgen v0.27 埠：8001](http://10.16.1.100:8001) docker-compose
-  
 <br>[Prometheus](http://10.16.1.100:9090)
 <br>[Promgen](http://10.16.1.100:9093)
 
 # Prom 10.16.1.113 （測試用）
-<br>[Grafana](http://10.16.1.113:3000) 
+[Grafana](http://10.16.1.113:3000) 
 
 
