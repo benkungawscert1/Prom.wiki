@@ -1,11 +1,11 @@
 Welcome to the Prom wiki!
 # Prom 10.16.1.98 （公用）
-<br>[Promgen](http://10.16.1.98) 
+<br>[Promgen v0.27](http://10.16.1.98) 
 <br>[Prometheus](http://10.16.1.98:9090)
 <br>[Promgen](http://10.16.1.98:9093)
 <br>[Grafana](http://10.16.1.98:3000)
 # Prom 10.16.1.101 （測試用：二進安裝）
-<br>[Promgen](http://10.16.1.101) 
+<br>[Promgen v0.26](http://10.16.1.101) 
 <br>[Prometheus](http://10.16.1.101:9090)
 <br>[Promgen](http://10.16.1.101:9093)
 <br>[Grafana](http://10.16.1.101:3000)
