@@ -5,7 +5,7 @@
 * [Promgen Documentation ](https://media.readthedocs.org/pdf/promgen/latest/promgen.pdf)
 * [https://github.com/line/promgen ](https://github.com/line/promgen)
 * [Sending email with the Alertmanager via Gmail ](https://www.robustperception.io/sending-email-with-the-alertmanager-via-gmail/n)
-
+* [Sign in using App Passwords ](https://support.google.com/accounts/answer/185833?hl=en)
 
 
 
