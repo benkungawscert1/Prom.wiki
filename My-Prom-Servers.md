@@ -9,7 +9,7 @@ Welcome to the Prom wiki!
 | ------------- | -------------            | ------------- |
 | Promgen       | http://10.16.1.101       | v0.26         |
 | Prometheus    | http://10.16.1.101:9090  | v2.1.0        |
-| Alertmanager  | http://10.16.1.101:9090  | v2.1.0        |
+| Alertmanager  | http://10.16.1.101:9093  | v2.1.0        |
 | Grafana       | N/A                      | N/A           |
 
 # Prom 10.16.1.100（測試用：容器安裝）
