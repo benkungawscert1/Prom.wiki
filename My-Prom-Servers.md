@@ -12,10 +12,6 @@ Welcome to the Prom wiki!
 | Alertmanager  | http://10.16.1.101:9090  | v2.1.0        |
 | Grafana       | N/A                      | N/A           |
 
-<br>[Promgen v0.26](http://10.16.1.101) 
-<br>[Prometheus v2.1.0](http://10.16.1.101:9090)
-<br>[Promgen](http://10.16.1.101:9093)
-<br>[Grafana](http://10.16.1.101:3000)
 # Prom 10.16.1.100（測試用：容器安裝）
 [Promgen v0.27 埠：8000](http://10.16.1.100:8000) docker-run
 <br>[Promgen v0.27 埠：8001](http://10.16.1.100:8001) docker-compose
