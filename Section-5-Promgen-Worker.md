@@ -1,6 +1,18 @@
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method---binary"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Promgen</a>
 
 #### [  [Section 4 - Web Server Deployment](https://github.com/benkungawscert1/Prom/wiki/Section-4---Web-Server-Deployment)| Next --> [Promgen Login](https://github.com/benkungawscert1/Prom/wiki/Promgen-Login) ]
+
+# Docker Installation 
+
+``` shell
+# wget -qO- https://get.docker.com/ | sh
+# sudo usermod -aG docker $(whoami
+# sudo systemctl enable docker.service
+# sudo systemctl start docker.service
+# systemctl status docker.service
+# docker --version
+Docker version 18.04.0-ce, build 3d479c0
+```
 # redis
 ``` shell
 # mkdir -p ~/redis ~/redis/data
