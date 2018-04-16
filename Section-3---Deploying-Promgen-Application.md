@@ -30,3 +30,8 @@ Successfully installed mysqlclient-1.3.12
 # echo 'mysql://root:12345678@127.0.0.1/promgen' > DATABASE_URL
 
 ```
+* Create a file promgen.yml
+``` shell 
+cp /root/promgen/promgen/tests/examples/promgen.yml .
+```
+
