@@ -5,7 +5,8 @@
 ```
 # Docker Compose Installation
 * [Docker-Compose-Installation](https://github.com/benkungawscert1/Prom/wiki/Docker-Compose-Installation)
-# Run Promgen
+
+# Run Promgen with docker-compose
 ``` shell
 # cd ~/promgen/
 # docker-compose up -d
