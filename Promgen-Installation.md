@@ -30,5 +30,14 @@
 
 # cd ~/promgen/
 # docker-compose  -f docker-compose-aceredc.yml up -d
+Creating promgen_blackbox_1 ... done
+Creating promgen_mysql_1    ... done
+Creating promgen_redis_1    ... done
+Creating promgen_base_1     ... done
+Creating promgen_web_1      ... done
+Creating promgen_alertmanager_1 ... done
+Creating promgen_prometheus_1   ... done
+Creating promgen_worker_1       ... done
+
 ```
 
