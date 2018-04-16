@@ -12,5 +12,7 @@ Successfully installed mysqlclient-1.3.12
 
 # cd ~
 # git clone https://github.com/line/promgen.git
-# cd ~/promgen
+# sudo mkdir -p ~/.config/promgen
+# sudo chmod 777 ~/.config/promgen
+
 ```
