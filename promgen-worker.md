@@ -10,6 +10,7 @@ b4ff71108806        redis:3.2           "docker-entrypoint.s…"   44 seconds ag
 ```
 
 promgen worker 
+
 ``` shell
 celery -A promgen -l info --queues 10.16.1.100,celery 
-``` shell
+``` 
