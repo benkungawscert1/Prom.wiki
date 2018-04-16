@@ -33,6 +33,10 @@ server {
 ```
 # promgen static
 ``` shell
+# mkdir -p  /pg_static
+# sudo cp -r /root/.cache/promgen/* /pg_static/
+# sudo chown -R nginx /pg_static/*
+# sudo chmod 755 /pg_static/*
 
 ```
 
@@ -50,3 +54,19 @@ command = '/usr/bin/gunicorn'
 bind = '10.16.1.100:8000'
 workers = 3
 ```
+
+# supervisord
+``` shell 
+# sudo yum install supervisor -y
+# sudo systemctl start supervisord
+# sudo systemctl enable supervisord
+# vi /etc/supervisord.conf
+[program:promgen]
+command = gunicorn -c /promgen/gunicorn_config.py "promgen.wsgi:application" 
+```
+# Restart the required services 
+``` shell
+# sudo systemctl restart supervisord
+# sudo systemctl restart nginx
+```
+
