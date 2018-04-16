@@ -43,6 +43,16 @@ Finished processing dependencies for promgen==0.27.dev0
 
 # promgen bootstrap
 # promgen migrate
+# promgen createsuperuser
+# promgen collectstatic
+84 static files copied to '/root/.cache/promgen'.
+]# promgen runserver 0.0.0.0:8000
+Performing system checks...
 
+System check identified no issues (0 silenced).
+April 16, 2018 - 23:02:35
+Django version 1.11.12, using settings 'promgen.settings'
+Starting development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
 
 ```
