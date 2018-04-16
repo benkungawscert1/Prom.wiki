@@ -9,6 +9,7 @@
 ####   [Promgen Login](https://github.com/benkungawscert1/Prom/wiki/Promgen-Login)
 
 ### Promegen with prometheus
+[Prometheus Installation method binary](https://github.com/benkungawscert1/Prom/wiki/Prometheus-Installation-method---binary)
 ### Promegen with alertmanager
 
 
