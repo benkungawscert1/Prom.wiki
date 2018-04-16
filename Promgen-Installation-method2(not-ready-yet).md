@@ -18,6 +18,28 @@ name = MariaDB
 baseurl = http://yum.mariadb.org/10.1/centos7-amd64
 gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
 gpgcheck=1
+
+# sudo yum install MariaDB-server MariaDB-devel MariaDB-client -y
+# systemctl start mariadb
+# sudo systemctl enable mariadb
+# systemctl status  mariadb
+
+# sudo mysql_secure_installation
+
+# mysql -u root -p
+Enter password:
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MariaDB connection id is 11
+Server version: 10.1.32-MariaDB MariaDB Server
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MariaDB [(none)]> CREATE DATABASE promgen;
+Query OK, 1 row affected (0.00 sec)
+
+MariaDB [(none)]> quit
 ```
 
 
