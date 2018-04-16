@@ -25,6 +25,10 @@
 # echo 'mysql://promgen:promgen@127.0.0.1/promgen' > DATABASE_URL
 
 # cd ~/promgen/
-# docker-compose up -d
+# touch docker-compose-aceredc.yml
+# chmod 777 docker-compose-aceredc.yml
+
+# cd ~/promgen/
+# docker-compose  -f docker-compose-aceredc.yml up -d
 ```
 
