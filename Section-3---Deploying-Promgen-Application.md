@@ -2,7 +2,7 @@
 
 #### [Section 2 - MySQL Database Configurations](https://github.com/benkungawscert1/Prom/wiki/Section-2---MySQL-Database-Configurations)
 
-####  [Section-4---Web-Server-Deployment](https://github.com/benkungawscert1/Prom/wiki/Section-4---Web-Server-Deployment)
+####  [Section-4 Web-Server-Deployment](https://github.com/benkungawscert1/Prom/wiki/Section-4---Web-Server-Deployment)
 # Section 3 - Deploying Promgen Application
 ``` shell
 # pip3 install mysqlclient
