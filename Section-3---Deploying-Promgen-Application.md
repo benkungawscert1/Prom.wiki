@@ -42,4 +42,12 @@ cp /root/promgen/promgen/tests/examples/promgen.yml .
 Finished processing dependencies for promgen==0.27.dev0
 
 # promgen bootstrap
+/usr/lib/python3.6/site-packages/promgen-0.27.dev0-py3.6.egg/promgen/settings.py:220: UserWarning: Unset SECRET_KEY setting to random for now
+  warnings.warn('Unset SECRET_KEY setting to random for now')
+Bootstrapping Promgen
+Use )!5iq633ay(%$-1l#)h8b89^koqhfn4l@qjzgb5zgr%3)9cti# for SECRET_KEY ? (yes/no) yes
+Writing )!5iq633ay(%$-1l#)h8b89^koqhfn4l@qjzgb5zgr%3)9cti# to /root/.config/promgen/SECRET_KEY
+  Setting DATABASE_URL exists
+  Setting CELERY_BROKER_URL exists
+
 ```
