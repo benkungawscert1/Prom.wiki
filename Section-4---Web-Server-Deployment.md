@@ -30,4 +30,16 @@ server {
 # cd /etc/nginx/conf.d/
 # sudo ln -s /etc/nginx/sites-available/promgen.conf
 # sudo systemctl  restart nginx
+
+# pip3 install gunicorn
+Collecting gunicorn
+  Downloading gunicorn-19.7.1-py2.py3-none-any.whl (111kB)
+    100% |████████████████████████████████| 112kB 720kB/s
+Installing collected packages: gunicorn
+Successfully installed gunicorn-19.7.1
+# mkdir -p /promgen
+# vi /promgen/gunicorn_config.py
+command = '/usr/bin/gunicorn'
+bind = '10.16.1.100:8000'
+workers = 3
 ```
