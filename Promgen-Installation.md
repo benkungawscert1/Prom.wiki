@@ -33,5 +33,8 @@ Apr 17 03:59:51 promgen19 dockerd[2949]: time="2018-04-17T03:59:51.750572600..."
 Apr 17 03:59:51 promgen19 dockerd[2949]: time="2018-04-17T03:59:51.853769400..."
 Apr 17 03:59:51 promgen19 systemd[1]: Started Docker Application Container ...e.
 Hint: Some lines were ellipsized, use -l to show in full.
+# docker --version
+Docker version 18.04.0-ce, build 3d479c0
+
 ```
 ## Docker Compose Installation 
