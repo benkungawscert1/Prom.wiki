@@ -45,7 +45,7 @@ MariaDB [(none)]> quit
 
 # Section 3 - Deploying Promgen Application
 ``` shell
-]# pip3 install mysqlclient
+# pip3 install mysqlclient
 Collecting mysqlclient
   Using cached mysqlclient-1.3.12.tar.gz
 Installing collected packages: mysqlclient
