@@ -1,7 +1,7 @@
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method2(ongoing)"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">
 ####  [Section 3 - Deploying Promgen Application](https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application)
 Section 4  Web Server Deployment
-
+# nginx 
 ``` shell
 # yum install nginx -y
 # systemctl start nginx
@@ -30,7 +30,9 @@ server {
 # cd /etc/nginx/conf.d/
 # sudo ln -s /etc/nginx/sites-available/promgen.conf
 # sudo systemctl  restart nginx
-
+```
+# gunicorn package
+``` shell
 # pip3 install gunicorn
 Collecting gunicorn
   Downloading gunicorn-19.7.1-py2.py3-none-any.whl (111kB)
