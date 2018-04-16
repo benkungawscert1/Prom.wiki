@@ -7,5 +7,3 @@
 ####   [Promgen Login](https://github.com/benkungawscert1/Prom/wiki/Promgen-Login)
 Section 4  Web Server Deployment
 
-# Docker Compose Installation
-* [Docker-Compose-Installation](https://github.com/benkungawscert1/Prom/wiki/Docker-Compose-Installation)
