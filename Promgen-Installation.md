@@ -39,7 +39,7 @@ Creating promgen_alertmanager_1 ... done
 Creating promgen_prometheus_1   ... done
 Creating promgen_worker_1       ... done
 
-]# docker ps
+# docker ps
 CONTAINER ID        IMAGE                    COMMAND                  CREATED             STATUS              PORTS                    NAMES
 401848ade2fd        promgen                  "/docker-entrypoint.…"   2 minutes ago       Up 2 minutes        8000/tcp                 promgen_worker_1
 76b587e9d367        promgen                  "/docker-entrypoint.…"   2 minutes ago       Up 2 minutes        0.0.0.0:8080->8000/tcp   promgen_web_1
