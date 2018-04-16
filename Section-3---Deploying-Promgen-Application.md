@@ -14,5 +14,13 @@ Successfully installed mysqlclient-1.3.12
 # git clone https://github.com/line/promgen.git
 # sudo mkdir -p ~/.config/promgen
 # sudo chmod 777 ~/.config/promgen
+# cd ~/.config/promgen
+# touch CELERY_BROKER_URL
+# chmod 777 CELERY_BROKER_URL
+# echo 'redis://localhost:6379/0' >CELERY_BROKER_URL
+# touch CELERY_BROKER_URL
+# touch DATABASE_URL
+# chmod 777 DATABASE_URL
+# echo 'mysql://root:12345678@127.0.0.1/promgen' > DATABASE_URL
 
 ```
