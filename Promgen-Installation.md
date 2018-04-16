@@ -4,7 +4,7 @@
 # git clone https://github.com/line/promgen.git
 ```
 # Docker Compose Installation
-[Docker-Compose-Installation](https://github.com/benkungawscert1/Prom/wiki/Docker-Compose-Installation)
+* [Docker-Compose-Installation](https://github.com/benkungawscert1/Prom/wiki/Docker-Compose-Installation)
 # Run Promgen
 ``` shell
 # cd ~/promgen/
