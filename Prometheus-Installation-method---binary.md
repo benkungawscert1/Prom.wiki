@@ -12,3 +12,7 @@
 # firewall-cmd --permanent --add-port=9090/tcp
 # firewall-cmd --reload
 ```
+
+# Login 
+http://10.16.1.100:9090/graph
+
