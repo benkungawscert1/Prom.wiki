@@ -50,4 +50,6 @@ Writing )!5iq633ay(%$-1l#)h8b89^koqhfn4l@qjzgb5zgr%3)9cti# to /root/.config/prom
   Setting DATABASE_URL exists
   Setting CELERY_BROKER_URL exists
 
+# promgen migrate
+
 ```
