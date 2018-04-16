@@ -1,7 +1,7 @@
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method2(ongoing)"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">
 
 
-#### [ [Section 1 - System Components Installation](https://github.com/benkungawscert1/Prom/wiki/Section-1---System-Components-Installation) | [Section 3 - Deploying Promgen Application](https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application) ]
+#### [ [Section 1 - System Components Installation](https://github.com/benkungawscert1/Prom/wiki/Section-1---System-Components-Installation) | Next--> [Section 3 - Deploying Promgen Application](https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application) ]
 
 # Section 2 - MySQL Database Configurations
 
@@ -36,4 +36,4 @@ Query OK, 1 row affected (0.00 sec)
 MariaDB [(none)]> quit
 ```
 
-####  [Section 3 - Deploying Promgen Application](https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application)
+#### [ [Section 1 - System Components Installation](https://github.com/benkungawscert1/Prom/wiki/Section-1---System-Components-Installation) | Next--> [Section 3 - Deploying Promgen Application](https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application) ]
