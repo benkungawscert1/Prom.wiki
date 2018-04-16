@@ -13,7 +13,7 @@
 # firewall-cmd --reload
 ```
 
-# firewall
+# ntp
 ``` shell
 # systemctl start ntpd
 # systemctl enable ntpd
