@@ -18,6 +18,9 @@ b4ff71108806        redis:3.2           "docker-entrypoint.s…"   44 seconds ag
 
 ``` shell
 [root@promgen19 data]# celery -A promgen worker -l info --queue 10.16.1.100,celery
+``` 
+
+# celery worker response
 /usr/lib/python3.6/site-packages/celery-4.1.0-py3.6.egg/celery/platforms.py:795: RuntimeWarning: You're running the worker with superuser privileges: this is
 absolutely not recommended!
 
