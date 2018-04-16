@@ -1,4 +1,4 @@
-<a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method2(ongoing)"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">
+<a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method---binary"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">
 
 #### [ [Section 2 - MySQL Database Configurations](https://github.com/benkungawscert1/Prom/wiki/Section-2---MySQL-Database-Configurations) | Next --> [ Section 4 - Web Server Deployment](https://github.com/benkungawscert1/Prom/wiki/Section-4---Web-Server-Deployment) ]
 # Section 3 - Deploying Promgen Application
