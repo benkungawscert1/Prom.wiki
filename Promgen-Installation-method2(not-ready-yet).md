@@ -41,20 +41,9 @@ Query OK, 1 row affected (0.00 sec)
 
 MariaDB [(none)]> quit
 ```
-
-
 # Section 3 - Deploying Promgen Application
-``` shell
-# pip3 install mysqlclient
-Collecting mysqlclient
-  Using cached mysqlclient-1.3.12.tar.gz
-Installing collected packages: mysqlclient
-  Running setup.py install for mysqlclient ... done
-Successfully installed mysqlclient-1.3.12
+[https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application](https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application)
 
-# cd ~
-# git clone https://github.com/line/promgen.git
-# cd ~/promgen
-```
+
 # Docker Compose Installation
 * [Docker-Compose-Installation](https://github.com/benkungawscert1/Prom/wiki/Docker-Compose-Installation)
