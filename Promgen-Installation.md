@@ -39,5 +39,13 @@ Creating promgen_alertmanager_1 ... done
 Creating promgen_prometheus_1   ... done
 Creating promgen_worker_1       ... done
 
+]# docker ps
+CONTAINER ID        IMAGE                    COMMAND                  CREATED             STATUS              PORTS                    NAMES
+401848ade2fd        promgen                  "/docker-entrypoint.…"   2 minutes ago       Up 2 minutes        8000/tcp                 promgen_worker_1
+76b587e9d367        promgen                  "/docker-entrypoint.…"   2 minutes ago       Up 2 minutes        0.0.0.0:8080->8000/tcp   promgen_web_1
+22f441ea7e96        mysql                    "docker-entrypoint.s…"   3 minutes ago       Up 2 minutes        3306/tcp                 promgen_mysql_1
+1f52c2341e44        redis                    "docker-entrypoint.s…"   3 minutes ago       Up 2 minutes        6379/tcp                 promgen_redis_1
+f19d9f5edfe7        prom/blackbox-exporter   "/bin/blackbox_expor…"   3 minutes ago       Up 2 minutes        9115/tcp                 promgen_blackbox_1
+
 ```
 
