@@ -6,4 +6,5 @@ Section 4  Web Server Deployment
 # yum install nginx -y
 # systemctl start nginx
 # systemctl status nginx
+# sudo systemctl enable ngin
 ```
