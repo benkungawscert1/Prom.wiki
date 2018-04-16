@@ -31,6 +31,11 @@ server {
 # sudo ln -s /etc/nginx/sites-available/promgen.conf
 # sudo systemctl  restart nginx
 ```
+# promgen static
+``` shell
+
+```
+
 # gunicorn package
 ``` shell
 # pip3 install gunicorn
