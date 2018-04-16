@@ -13,6 +13,13 @@
 # firewall-cmd --reload
 ```
 
+# firewall
+``` shell
+# systemctl start ntpd
+# systemctl enable ntpd
+```
+
+
 # Login 
 http://10.16.1.100:9090/graph
 
