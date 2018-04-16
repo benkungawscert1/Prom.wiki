@@ -7,4 +7,27 @@ Section 4  Web Server Deployment
 # systemctl start nginx
 # systemctl status nginx
 # sudo systemctl enable ngin
+# mkdir -p /etc/nginx/sites-available/
+# vi /etc/nginx/sites-available/promgen.conf
+server {
+    listen 80;
+    server_name 10.16.1.100;
+
+  access_log /var/log/nginx/promgen.access_log main;
+  error_log  /var/log/nginx/promgen.error_log;
+
+      location /static/ {
+        alias /pg_static/;
+    }
+
+  location / {
+    proxy_pass http://10.16.1.100:8000;
+    proxy_set_header X-Forwarded-Host $server_name;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-Proto $scheme;
+  }
+}
+# cd /etc/nginx/conf.d/
+# sudo ln -s /etc/nginx/sites-available/promgen.conf
+# sudo systemctl  restart nginx
 ```
