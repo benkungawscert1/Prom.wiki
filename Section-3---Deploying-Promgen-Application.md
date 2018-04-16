@@ -16,14 +16,14 @@ Successfully installed mysqlclient-1.3.12
 # sudo chmod 777 ~/.config/promgen
 # cd ~/.config/promgen
 ```
-Create a file  CELERY_BROKER_URL 
+* Create a file  CELERY_BROKER_URL 
 ``` shell
 # touch CELERY_BROKER_URL
 # chmod 777 CELERY_BROKER_URL
 # echo 'redis://localhost:6379/0' >CELERY_BROKER_URL
 # touch CELERY_BROKER_URL
 ```
-Create a file DATABASE_URL
+* Create a file DATABASE_URL
 ``` shell 
 # touch DATABASE_URL
 # chmod 777 DATABASE_URL
