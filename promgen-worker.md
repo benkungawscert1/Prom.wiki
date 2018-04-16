@@ -1,4 +1,4 @@
-redis
+# redis
 ``` shell
 # mkdir -p ~/redis ~/redis/data
 # cd  ~/redis/data
