@@ -14,7 +14,7 @@ Welcome to the Prom wiki!
 | NFS           | 10.16.1.101:/mnt/nfsshare| N/A           |
 
 
-# Prom 10.16.1.100（測試用：容器安裝）
+# Prom 10.16.1.100 @prom18（測試用：容器安裝）
 [Promgen v0.27 埠：8000](http://10.16.1.100:8000) docker-run
 <br>[Promgen v0.27 埠：8001](http://10.16.1.100:8001) docker-compose
 <br>[Prometheus v2.2.1](http://10.16.1.100:9090)
