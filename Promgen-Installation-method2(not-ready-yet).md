@@ -8,10 +8,23 @@
 Python 3.6.4
 
 ```
-# Clone the Git Repository
+# Section 2 - MySQL Database Configurations
+''' shell
+# sudo vi /etc/yum.repos.d/MariaDB.repo
+[mariadb]
+name = MariaDB
+baseurl = http://yum.mariadb.org/10.1/centos7-amd64
+gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
+gpgcheck=1
+'''
+
+
+# Section 3 - Deploying Promgen Application
 ``` shell
-# cd ~/promgen
+# pip3 install mysqlclient
+# cd ~
 # git clone https://github.com/line/promgen.git
+# cd ~/promgen
 ```
 # Docker Compose Installation
 * [Docker-Compose-Installation](https://github.com/benkungawscert1/Prom/wiki/Docker-Compose-Installation)
