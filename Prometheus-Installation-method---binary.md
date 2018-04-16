@@ -1,4 +1,4 @@
-Prometheus Installation method - binary
+# Prometheus Installation method - binary
 ``` shell
 # cd ~
 
@@ -10,4 +10,9 @@ Prometheus Installation method - binary
 
 # /usr/local/prometheus/prometheus  --config.file="/usr/local/prometheus/prometheus.yml"   --web.console.templates="/usr/local/prometheus/consoles"   --web.console.libraries="/usr/local/prometheus/console_libraries"  --storage.tsdb.path="/var/lib/prometheus"  --web.enable-lifecycle
 
+```
+# firewall
+``` shell
+# firewall-cmd --permanent --add-port=9090/tcp
+# firewall-cmd --reload
 ```
