@@ -13,6 +13,17 @@
 
 # Run Promgen with docker-compose
 ``` shell
+# mkdir -p ~/.config/promgen
+# chmod 777 ~/.config/promgen
+# cd ~/.config/promgen/
+# touch CELERY_BROKER_URL
+# chmod 777 CELERY_BROKER_URL
+# echo 'redis://localhost:6379/0' >CELERY_BROKER_URL
+# touch CELERY_BROKER_URL
+# touch DATABASE_URL
+# chmod 777 DATABASE_URL
+# echo 'mysql://promgen:promgen@127.0.0.1/promgen' > DATABASE_URL
+
 # cd ~/promgen/
 # docker-compose up -d
 ```
