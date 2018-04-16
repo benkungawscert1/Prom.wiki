@@ -77,7 +77,7 @@ command = gunicorn -c /promgen/gunicorn_config.py "promgen.wsgi:application"
 Permissive
 # firewall-cmd --permanent --add-port=80/tcp
 success
-]# firewall-cmd --reload
+# firewall-cmd --reload
 success
 ```
 
