@@ -11,7 +11,7 @@ b4ff71108806        redis:3.2           "docker-entrypoint.s…"   44 seconds ag
 # firewall-cmd --reload
 ```
 
-promgen worker 
+# celery worker 
 
 ``` shell
 [root@promgen19 data]# celery -A promgen worker -l info --queue 10.16.1.100,celery
