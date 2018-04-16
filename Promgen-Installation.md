@@ -20,6 +20,9 @@ Docker version 18.04.0-ce, build 3d479c0
 ``` shell
 # sudo yum install epel-release
 # sudo yum install -y python-pip
-
+# sudo pip install docker-compose
+# sudo yum upgrade python*
+# docker-compose --version
+docker-compose version 1.21.0, build 5920eb0
 ```
 
