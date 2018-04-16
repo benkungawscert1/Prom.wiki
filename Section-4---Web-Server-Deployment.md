@@ -69,4 +69,16 @@ command = gunicorn -c /promgen/gunicorn_config.py "promgen.wsgi:application"
 # sudo systemctl restart supervisord
 # sudo systemctl restart nginx
 ```
+# firewall allow
+``` shell
+# sudo systemctl restart nginx
+# sudo setenforce 0
+# getenforce
+Permissive
+# firewall-cmd --permanent --add-port=80/tcp
+success
+]# firewall-cmd --reload
+success
+```
+
 
