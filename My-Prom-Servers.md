@@ -4,7 +4,7 @@ Welcome to the Prom wiki!
 <br>[Prometheus v2.2.1](http://10.16.1.98:9090)
 <br>[Promgen](http://10.16.1.98:9093)
 <br>[Grafana](http://10.16.1.98:3000)
-# Prom 10.16.1.101 （測試用：二進安裝）
+# Prom 10.16.1.101 @promgen14（測試用：二進安裝）
 | Prom Item  | Link | Version
 | ------------- | -------------            | ------------- |
 | Promgen       | http://10.16.1.101       | v0.26         |
