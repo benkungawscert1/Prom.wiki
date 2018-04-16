@@ -35,3 +35,9 @@ Successfully installed mysqlclient-1.3.12
 cp /root/promgen/promgen/tests/examples/promgen.yml .
 ```
 
+* Run Promgen Web
+``` shell
+# cd ~/promgen/
+# python3 setup.py install
+Finished processing dependencies for promgen==0.27.dev0
+```
