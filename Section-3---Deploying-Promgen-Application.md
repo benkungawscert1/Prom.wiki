@@ -40,4 +40,6 @@ cp /root/promgen/promgen/tests/examples/promgen.yml .
 # cd ~/promgen/
 # python3 setup.py install
 Finished processing dependencies for promgen==0.27.dev0
+
+# promgen bootstrap
 ```
