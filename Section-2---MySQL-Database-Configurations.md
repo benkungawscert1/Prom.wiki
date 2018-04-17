@@ -41,4 +41,3 @@ Query OK, 1 row affected (0.00 sec)
 MariaDB [(none)]> quit
 ```
 
-#### [ [Section 1 - System Components Installation](https://github.com/benkungawscert1/Prom/wiki/Section-1---System-Components-Installation) | Next--> [Section 3 - Deploying Promgen Application](https://github.com/benkungawscert1/Prom/wiki/Section-3---Deploying-Promgen-Application) ]
