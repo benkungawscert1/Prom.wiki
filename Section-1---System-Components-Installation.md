@@ -10,8 +10,6 @@
 ####  [Section 5 - Promgen Worker](https://github.com/benkungawscert1/Prom/wiki/Section-5-Promgen-Worker)
 ####   [Section 6 - Promgen Login](https://github.com/benkungawscert1/Prom/wiki/Section-6---Promgen-Login)
 
-### Promgen with Prometheus and Alertmanager
-#### [Section 7 - Prometheus Installation method binary](https://github.com/benkungawscert1/Prom/wiki/Section-7---Prometheus-Installation-method--binary)
 
 ``` shell
 # yum -y install https://centos7.iuscommunity.org/ius-release.rpm
