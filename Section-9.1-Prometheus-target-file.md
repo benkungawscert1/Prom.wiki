@@ -2,7 +2,7 @@
 
 #### [Section 9 - Promgen configuration file for Prometheus and Alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-9-Promgen-configuration-file-for-Prometheus-and-Alertmanager)
 ##### [Section 9.0 - Promgen.yml configuration](https://github.com/benkungawscert1/Prom/wiki/Section-9.0-Promgen.yml-configuration)
-##### *[Section 9.1 - Prometheus target file](https://github.com/benkungawscert1/Prom/wiki/Section-9.1-Prometheus-target-file)
+##### [--> Section 9.1 - Prometheus target file](https://github.com/benkungawscert1/Prom/wiki/Section-9.1-Prometheus-target-file)
 
 # Add a farm Promgen web
 ![add target](https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_target_json.png)
