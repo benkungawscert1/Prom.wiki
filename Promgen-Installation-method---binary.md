@@ -8,15 +8,11 @@
 ####  [Section 5 - Promgen Worker](https://github.com/benkungawscert1/Prom/wiki/Section-5-Promgen-Worker)
 ####   [Section 6 - Promgen Login](https://github.com/benkungawscert1/Prom/wiki/Section-6---Promgen-Login)
 
-### Prometheus and Alertmanager Insstallation
+### configuration of Prometheus and Alertmanager 
 #### [Section 7 - Prometheus Installation method binary](https://github.com/benkungawscert1/Prom/wiki/Section-7---Prometheus-Installation-method--binary)
-
 #### [Section 8 - Alertmanager Installation method binary](https://github.com/benkungawscert1/Prom/wiki/Section-8--Alertmanager-Installation-method-binary)
-
-### Promgen configuration file settings (3 subsessions)
 #### [Section 9 - Promgen configuration file for Prometheus and Alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-9-Promgen-configuration-file-for-Prometheus-and-Alertmanager)
 
-### Prometheus configuration file settings (3 subsessions)
 #### [ Section 10 - Prometheus.yml Settings ](https://github.com/benkungawscert1/Prom/wiki/Section-10---Prometheus.yml)
 
 
