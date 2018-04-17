@@ -10,7 +10,7 @@
 
 ### Promegen with prometheus
 #### [Section 7 - Prometheus Installation method binary](https://github.com/benkungawscert1/Prom/wiki/Section-7---Prometheus-Installation-method--binary)
-#### [Section 8 - Promgen target and rule files configuration](https://github.com/benkungawscert1/Prom/wiki/Section-8-Promgen-target-and-rule-files-confuguration)
+#### [Section 8 - Promgen configuration file for Prometheus and Alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-8-Promgen-configuration-file-for-Prometheus-and-Alertmanager)
 ### Promegen with alertmanager
 
 
