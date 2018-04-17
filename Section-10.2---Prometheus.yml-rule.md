@@ -1,5 +1,8 @@
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method---binary"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Promgen</a>
 
+#### [ Section 10 - Prometheus.yml Settings ](https://github.com/benkungawscert1/Prom/wiki/Section-10---Prometheus.yml)
+##### [ Section 10.1 - Prometheus.yml for target](https://github.com/benkungawscert1/Prom/wiki/Section-10.1---Prometheus.yml-target)
+##### [ Section 10.2 - Prometheus.yml for target](https://github.com/benkungawscert1/Prom/wiki/Section-10.2---Prometheus.yml-rule)
 
 # Prometheus rules
 ``` shell
