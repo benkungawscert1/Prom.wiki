@@ -10,5 +10,8 @@ scrape_configs:
       - files:
         - "/usr/local/prometheus/prometheus/rules/promgen.target.json"
 ```
+# Prometheus targets
+http://10.16.1.100:9090/targets
+
 # Prometheus service discovery
 http://10.16.1.100:9090/service-discovery
