@@ -21,3 +21,4 @@ http://10.16.1.100:9090/rules
 
 # Prometheus alerts
 http://10.16.1.100:9090/alerts
+![https://github.com/benkungawscert1/webhook1/blob/master/prometheus_alerts.png](https://github.com/benkungawscert1/webhook1/blob/master/prometheus_alerts.png)
