@@ -19,10 +19,6 @@ alertmanager:
 config_writer:
   # Output target configuration to this path
   path: /usr/local/prometheus/rules/promgen.target.json
-
-url_writer:
-  path: /etc/prometheus/blackbox.json
-
 ```
 # Add a farm Promgen web
 ![add target](https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_target_json.png)
