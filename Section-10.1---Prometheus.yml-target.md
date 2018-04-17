@@ -1,4 +1,4 @@
-#Prometheus configuration file
+# Prometheus configuration file
 ``` shell
 #vi /usr/local/prometheus/prometheus.yml
 
