@@ -18,6 +18,8 @@
 ##### [ Section 9.2 - Prometheus rule file](https://github.com/benkungawscert1/Prom/wiki/Section-9.2-Prometheus-Rule-files)
 
 ### Ptometheus service discovery configuration 
+##### [ Section 10.1 - Prometheus.yml target)](https://github.com/benkungawscert1/Prom/wiki/Section-10.1---Prometheus.yml-target)
+
 
 
 
