@@ -1,5 +1,9 @@
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method---binary"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Promgen</a>
 
+#### [Section 7 - Prometheus Installation method binary](https://github.com/benkungawscert1/Prom/wiki/Section-7---Prometheus-Installation-method--binary)
+#### [Section 8 - Alertmanager Installation method binary](https://github.com/benkungawscert1/Prom/wiki/Section-8--Alertmanager-Installation-method-binary)
+#### [Section 9 - Promgen configuration file for Prometheus and Alertmanager]
+
 # Prometheus Installation method - binary
 ``` shell
 # cd ~
