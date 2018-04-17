@@ -5,5 +5,5 @@ Section 10.2   Prometheus.yml rule
 rule_files:
   # - "first_rules.yml"
   # - "second_rules.yml"
-  - "/usr/local/prometheus/rules/promgen.rules.yml"
+  - "/usr/local/prometheus/rules/promgen.rule.yml"
 ```
