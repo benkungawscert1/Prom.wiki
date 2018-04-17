@@ -1,4 +1,4 @@
-
+#Prometheus configuration file
 ``` shell
 #vi /usr/local/prometheus/prometheus.yml
 
@@ -10,3 +10,5 @@ scrape_configs:
       - files:
         - "/usr/local/prometheus/prometheus/rules/promgen.target.json"
 ```
+#Prometheus service discovery
+http://10.16.1.100:9090/service-discovery
