@@ -1,4 +1,4 @@
-Alertmanager Installation method binary
+# Alertmanager Installation method - binary
 ``` shell
 # cd ~
 # wget https://github.com/prometheus/alertmanager/releases/download/v0.15.0-rc.0/alertmanager-0.15.0-rc.0.linux-amd64.tar.gz
