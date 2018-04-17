@@ -17,4 +17,3 @@
 # python3 --version
 Python 3.6.4
 ```
-#### [Next--> [Section 2 - MySQL Database Configurations](https://github.com/benkungawscert1/Prom/wiki/Section-2---MySQL-Database-Configurations) ]
