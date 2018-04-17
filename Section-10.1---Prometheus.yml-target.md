@@ -10,6 +10,8 @@ scrape_configs:
       - files:
         - "/usr/local/prometheus/prometheus/rules/promgen.target.json"
 ```
+# Promgen add a farm
+
 # Prometheus targets
 http://10.16.1.100:9090/targets
 
