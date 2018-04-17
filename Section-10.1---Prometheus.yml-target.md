@@ -14,6 +14,6 @@ scrape_configs:
 ![https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_add_farm.png](https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_add_farm.png)
 # Prometheus targets
 http://10.16.1.100:9090/targets
-
+![https://github.com/benkungawscert1/webhook1/blob/master/prometheus_target.png](https://github.com/benkungawscert1/webhook1/blob/master/prometheus_target.png)
 # Prometheus service discovery
 http://10.16.1.100:9090/service-discovery
