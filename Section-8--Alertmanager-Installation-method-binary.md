@@ -1,1 +1,8 @@
 Alertmanager Installation method binary
+
+# cd ~
+# wget https://github.com/prometheus/alertmanager/releases/download/v0.15.0-rc.0/alertmanager-0.15.0-rc.0.linux-amd64.tar.gz
+# tar -xvzf alertmanager-0.15.0-rc.0.linux-amd64.tar.gz
+# cd alertmanager-0.15.0-rc.0.linux-amd64/
+# ./alertmanager --config.file="simple.yml" --web.listen-address=":9093"
+
