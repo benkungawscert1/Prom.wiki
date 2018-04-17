@@ -6,7 +6,7 @@
 ##### <img src="https://github.com/benkungawscert1/webhook1/blob/master/point_images.png" align="top" height="18" width="18"></a> [ Section 10.3 - Prometheus.yml for alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-10.3---Prometheus.yml-alertmanager)
 
 
-# Prometheus rules
+# Prometheus configuration file
 ``` shell
 # Alertmanager configuration
 alerting:
