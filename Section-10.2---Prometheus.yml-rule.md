@@ -16,3 +16,5 @@ rule_files:
 ![https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_edc-1_serviceY_rule_yml.png](https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_edc-1_serviceY_rule_yml.png)
 # Prometheus rules
 http://10.16.1.100:9090/rules
+
+![https://github.com/benkungawscert1/webhook1/blob/master/prometheus_rules.png](https://github.com/benkungawscert1/webhook1/blob/master/prometheus_rules.png)
