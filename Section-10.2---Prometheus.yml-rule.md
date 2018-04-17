@@ -18,3 +18,6 @@ rule_files:
 http://10.16.1.100:9090/rules
 
 ![https://github.com/benkungawscert1/webhook1/blob/master/prometheus_rules.png](https://github.com/benkungawscert1/webhook1/blob/master/prometheus_rules.png)
+
+# Prometheus alerts
+http://10.16.1.100:9090/alerts
