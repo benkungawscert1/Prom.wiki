@@ -6,6 +6,6 @@
 ####  [Section 5 - Promgen Worker](https://github.com/benkungawscert1/Prom/wiki/Section-5-Promgen-Worker)
 ####   <img src="https://github.com/benkungawscert1/webhook1/blob/master/point_images.png" align="top" height="18" width="18"></a> [Section 6 - Promgen Login](https://github.com/benkungawscert1/Prom/wiki/Section-6---Promgen-Login)
 
-# Login
+# Section 6   Promgen Login
 * http://10.16.1.100/login/?next=/
 ![https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_login.png](https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_login.png)
