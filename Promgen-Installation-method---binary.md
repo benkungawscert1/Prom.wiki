@@ -19,11 +19,9 @@
 ##### [Section 9.1 - Prometheus target file](https://github.com/benkungawscert1/Prom/wiki/Section-9.1-Prometheus-target-file)
 ##### [ Section 9.2 - Prometheus rule file](https://github.com/benkungawscert1/Prom/wiki/Section-9.2-Prometheus-Rule-files)
 
-### Prometheus configuration file settings 
+### Prometheus configuration file settings (3 subsessions)
 #### [ Section 10 - Prometheus.yml Settings ](https://github.com/benkungawscert1/Prom/wiki/Section-10---Prometheus.yml)
-##### [ Section 10.1 - Prometheus.yml for target](https://github.com/benkungawscert1/Prom/wiki/Section-10.1---Prometheus.yml-target)
-##### [ Section 10.2 - Prometheus.yml for rule](https://github.com/benkungawscert1/Prom/wiki/Section-10.2---Prometheus.yml-rule)
-##### [ Section 10.3 - Prometheus.yml for alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-10.3---Prometheus.yml-for-alertmanager)
+
 
 ### Promgen User Interface  
 #### [ Section 11 - Promgen web](https://github.com/benkungawscert1/Prom/wiki/Section-11---Promgen-web)
