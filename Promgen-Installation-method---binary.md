@@ -8,14 +8,14 @@
 ####  [Section 5 - Promgen Worker](https://github.com/benkungawscert1/Prom/wiki/Section-5-Promgen-Worker)
 ####   [Section 6 - Promgen Login](https://github.com/benkungawscert1/Prom/wiki/Section-6---Promgen-Login)
 
-### Configuration of Prometheus and Alertmanager 
+### <img src="https://github.com/benkungawscert1/webhook1/blob/master/section_icon.png" align="top" height="18" width="18"></a>Configuration of Prometheus and Alertmanager 
 #### [Section 7 - Prometheus Installation -- binary method](https://github.com/benkungawscert1/Prom/wiki/Section-7---Prometheus-Installation-method--binary)
 #### [Section 8 - Alertmanager Installation -- binary method](https://github.com/benkungawscert1/Prom/wiki/Section-8--Alertmanager-Installation-method-binary)
 #### [Section 9 - Promgen configuration settings](https://github.com/benkungawscert1/Prom/wiki/Section-9-Promgen-configuration-file-for-Prometheus-and-Alertmanager)
 #### [ Section 10 - Prometheus configuration settings ](https://github.com/benkungawscert1/Prom/wiki/Section-10---Prometheus.yml)
 
 
-### Promgen User Interface  
+### <img src="https://github.com/benkungawscert1/webhook1/blob/master/section_icon.png" align="top" height="18" width="18"></a>Promgen User Interface  
 #### [ Section 11 - Promgen web](https://github.com/benkungawscert1/Prom/wiki/Section-11---Promgen-web)
 ##### [ Section 11.1 - Promgen alert slience](https://github.com/benkungawscert1/Prom/wiki/Section-11.1---Promgen-web-alert-slience)
 #### [ Section 12 - Promgen CLI](https://github.com/benkungawscert1/Prom/wiki/Section-12---Promgen-cli)
