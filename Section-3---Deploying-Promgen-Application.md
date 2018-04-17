@@ -35,6 +35,13 @@ Successfully installed mysqlclient-1.3.12
 cp /root/promgen/promgen/tests/examples/promgen.yml .
 ```
 
+* firewall
+``` shell
+# firewall-cmd --permanent --add-port=9090/tcp
+# firewall-cmd --reload
+```
+
+
 * Run Promgen Web
 ``` shell
 # cd ~/promgen/
