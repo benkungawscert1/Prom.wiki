@@ -27,7 +27,7 @@ Successfully installed mysqlclient-1.3.12
 ``` shell 
 # touch DATABASE_URL
 # chmod 777 DATABASE_URL
-# echo 'mysql://root:12345678@127.0.0.1/promgen' > DATABASE_URL
+# echo 'mysql://root:12345678@localhost:3306/promgen' > DATABASE_URL
 
 ```
 * Create a file promgen.yml
