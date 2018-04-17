@@ -17,7 +17,7 @@
 ##### [Section 9.1 - Prometheus target file](https://github.com/benkungawscert1/Prom/wiki/Section-9.1-Prometheus-target-file)
 ##### [ Section 9.2 - Prometheus rule file](https://github.com/benkungawscert1/Prom/wiki/Section-9.2-Prometheus-Rule-files)
 
-### Promegen with alertmanager
+### Ptometheus service discovery configuration 
 
 
 
