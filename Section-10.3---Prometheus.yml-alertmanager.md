@@ -3,3 +3,4 @@
 #### [ Section 10 - Prometheus.yml Settings ](https://github.com/benkungawscert1/Prom/wiki/Section-10---Prometheus.yml)
 ##### [ Section 10.1 - Prometheus.yml for target](https://github.com/benkungawscert1/Prom/wiki/Section-10.1---Prometheus.yml-target)
 ##### [ Section 10.2 - Prometheus.yml for target](https://github.com/benkungawscert1/Prom/wiki/Section-10.2---Prometheus.yml-rule)
+##### [ Section 10.3 - Prometheus.yml for alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-10.3---Prometheus.yml-alertmanager)
