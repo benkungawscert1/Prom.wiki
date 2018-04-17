@@ -7,3 +7,8 @@ Alertmanager Installation method binary
 # ./alertmanager --config.file="simple.yml" --web.listen-address=":9093"
 ```
 
+# firewall
+``` shell
+# firewall-cmd --permanent --add-port=9090/tcp
+# firewall-cmd --reload
+```
