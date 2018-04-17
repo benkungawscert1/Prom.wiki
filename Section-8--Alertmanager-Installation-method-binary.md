@@ -1,0 +1,1 @@
+Alertmanager Installation method binary
