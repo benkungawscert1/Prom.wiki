@@ -12,3 +12,6 @@ Alertmanager Installation method binary
 # firewall-cmd --permanent --add-port=9093/tcp
 # firewall-cmd --reload
 ```
+
+# Login
+http://10.16.1.100:9093/#/status
