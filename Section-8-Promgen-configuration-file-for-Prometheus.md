@@ -1,6 +1,6 @@
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method---binary"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Promgen</a>
 
-# Promgen configuration file
+# Promgen configuration file (partial)
 ``` shell
 # vi /root/.config/promgen/promgen.yml
 # Prometheus settings
