@@ -9,6 +9,6 @@ Alertmanager Installation method binary
 
 # firewall
 ``` shell
-# firewall-cmd --permanent --add-port=9090/tcp
+# firewall-cmd --permanent --add-port=9093/tcp
 # firewall-cmd --reload
 ```
