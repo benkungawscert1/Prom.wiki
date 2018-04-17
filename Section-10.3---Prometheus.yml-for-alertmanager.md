@@ -23,4 +23,4 @@ http://10.16.1.100:9090/alerts
 # Alertmanager alerts 
 http://10.16.1.100:9093/#/alerts
 
-
+![https://github.com/benkungawscert1/webhook1/blob/master/alertmanager_alerts_active.png](https://github.com/benkungawscert1/webhook1/blob/master/alertmanager_alerts_active.png)
