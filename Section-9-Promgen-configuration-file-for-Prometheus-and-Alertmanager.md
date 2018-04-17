@@ -8,3 +8,6 @@
 ##### [Section 9.0 - Promgen.yml configuration](https://github.com/benkungawscert1/Prom/wiki/Section-9.0-Promgen.yml-configuration)
 ##### [Section 9.1 - Prometheus target file](https://github.com/benkungawscert1/Prom/wiki/Section-9.1-Prometheus-target-file)
 ##### [ Section 9.2 - Prometheus rule file](https://github.com/benkungawscert1/Prom/wiki/Section-9.2-Prometheus-Rule-files)
+#### [ Section 10 - Prometheus.yml Settings ](https://github.com/benkungawscert1/Prom/wiki/Section-10---Prometheus.yml)
+##### [ Section 10.1 - Prometheus.yml for target](https://github.com/benkungawscert1/Prom/wiki/Section-10.1---Prometheus.yml-target)
+##### [ Section 10.2 - Prometheus.yml for target](https://github.com/benkungawscert1/Prom/wiki/Section-10.2---Prometheus.yml-rule)
