@@ -11,7 +11,7 @@ scrape_configs:
         - "/usr/local/prometheus/prometheus/rules/promgen.target.json"
 ```
 # Promgen add a farm
-
+![https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_add_farm.png](https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_add_farm.png)
 # Prometheus targets
 http://10.16.1.100:9090/targets
 
