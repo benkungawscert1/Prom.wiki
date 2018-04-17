@@ -24,7 +24,7 @@
 ##### [ Section 10.3 - Prometheus.yml for alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-10.3---Prometheus.yml-for-alertmanager)
 
 ### Promgen web configuration  
-##### [ Section 11.1 - Prometheus.yml for alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-11.1---Promgen web alert slience)
+##### [ Section 11.1 - Prometheus.yml for alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-11.1---Promgen-web-alert-slience)
 
 
 
