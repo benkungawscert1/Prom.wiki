@@ -53,7 +53,7 @@ Finished processing dependencies for promgen==0.27.dev0
 # promgen createsuperuser
 # promgen collectstatic
 84 static files copied to '/root/.cache/promgen'.
-]# promgen runserver 0.0.0.0:8000
+# promgen runserver 0.0.0.0:8000
 Performing system checks...
 
 System check identified no issues (0 silenced).
