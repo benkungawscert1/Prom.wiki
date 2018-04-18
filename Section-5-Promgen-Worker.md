@@ -35,10 +35,14 @@ b4ff71108806        redis:3.2           "docker-entrypoint.s…"   44 seconds ag
 # celery worker 
 
 ``` shell
-# celery -A promgen worker -l info --queue localhost
+# vi /etc/supervisord.conf
+[program:celery]
+command=/usr/bin/celery -A promgen worker -l info --queue localhost
+# sudo systemctl restart supervisord
 ``` 
-# DO NOT PERFORM FOLLOWING COMMAND
+# [DEBUG]DO NOT PERFORM FOLLOWING COMMAND
 ``` shell
+# celery -A promgen worker -l info --queue localhost
 # celery -A promgen worker -l info --queue 10.16.1.100,celery
 # celery -A promgen worker -l info --queue 10.16.1.100
 
