@@ -19,7 +19,7 @@
 # docker --version
 Docker version 18.04.0-ce, build 3d479c0
 ```
-# redis
+# Redis
 ``` shell
 # mkdir -p ~/redis ~/redis/data
 # cd  ~/redis/data
@@ -32,7 +32,7 @@ b4ff71108806        redis:3.2           "docker-entrypoint.s…"   44 seconds ag
 # firewall-cmd --reload
 ```
 
-# celery worker 
+# Celery Worker 
 
 ``` shell
 # vi /etc/supervisord.conf
