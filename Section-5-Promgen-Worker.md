@@ -46,4 +46,15 @@ command=/usr/bin/celery -A promgen worker -l info --queue localhost
 # celery -A promgen worker -l info --queue 10.16.1.100,celery
 # celery -A promgen worker -l info --queue 10.16.1.100
 
-``` 
+```
+# Celery Worker is responsible  following tasks
+```
+[tasks]
+  . promgen.celery.debug_task
+  . promgen.prometheus.reload_prometheus
+  . promgen.prometheus.write_config
+  . promgen.prometheus.write_rules
+  . promgen.prometheus.write_urls
+  . promgen.tasks.send_notification
+
+```
