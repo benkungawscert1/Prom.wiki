@@ -35,6 +35,11 @@ b4ff71108806        redis:3.2           "docker-entrypoint.s…"   44 seconds ag
 # celery worker 
 
 ``` shell
-[root@promgen19 data]# celery -A promgen worker -l info --queue 10.16.1.100,celery
+# celery -A promgen worker -l info --queue localhost
 ``` 
+# DO NOT PERFORM FOLLOWING COMMAND
+``` shell
+# celery -A promgen worker -l info --queue 10.16.1.100,celery
+# celery -A promgen worker -l info --queue 10.16.1.100
 
+``` 
