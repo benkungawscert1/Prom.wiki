@@ -4,4 +4,6 @@ docker run -d --name redis_exporter -p 9121:9121 oliver006/redis_exporter
 https://github.com/oliver006/redis_exporter/releases/
 ``` shell
 # wget https://github.com/oliver006/redis_exporter/releases/download/v0.17.2/redis_exporter-v0.17.2.linux-amd64.tar.gz
+# tar -xvzf redis_exporter-v0.17.2.linux-amd64.tar.gz
+# ./redis_exporter
 ```
