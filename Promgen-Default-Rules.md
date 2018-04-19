@@ -6,19 +6,31 @@ Prometheus Test Plan
 ## EDC-1 » EDC-1_svc-1 » P_1_1_Grafana
 
 | alert                                             | expr                                           |
-| :---                                              | :---                                            |
+| :---                                              | :---                                           |
 | PromUnitTest_grafanaInstanceStartTotal            | grafana_instance_start_total !=1               |
 
 ## EDC-1 » EDC-1_svc-1 » P_1_1_Node
 | alert                                             | expr                                           |
-| :---                                              | :---                                            |
+| :---                                              | :---                                           |
 | PromUintTest_nodeCpuUsageRate                     | 100- irate(node_cpu{mode="idle"}[5m])*100 >75  |
 | PromUintTest_nodeMemoryUsageRate                  |(((node_memory_MemTotal  - node_memory_MemFree - node_memory_Cached) / (node_memory_MemTotal)|
 | PromUnitTest_nodeFileSystemRootfsUsageRate        |((node_filesystem_size{fstype="rootfs",mountpoint="/"} - node_filesystem_free{fstype="rootfs",mountpoint="/"})/node_filesystem_size{fstype="rootfs",mountpoint="/"} * 100) >75 |
 | PromUnitTest_nodeUpState                          | up != 1                                         |
 
 ## EDC-1 » EDC-1_svc-1 » P_1_1_Prometheus
-| alert                                             | expr                                           |
+| alert                                             | expr                                            |
 | :---                                              | :---                                            |
 | PromUintTest_prometheusConfigLastReloadState      | prometheus_config_last_reload_successful !=1    |
+
+## EDC-1 » EDC-1_svc-1 » P_1_1_Sql
+| alert                                             | expr                                            |
+| :---                                              | :---                                            |
+| PromUintTest_mysqlUpState      | mysql_up !=1    |
+
+## EDC-1 » EDC-1_svc-1 » P_1_1_Redis
+| alert                                             | expr                                            |
+| :---                                              | :---                                            |
+| PromUnitTest_redisUpState                         | redis_up !=1                                    |
+
+
 
