@@ -7,3 +7,4 @@ Prometheus Test Plan
 | PromUintTest_nodeCpuUsageRate                     | 100- irate(node_cpu{mode="idle"}[5m])*100 >75               |
 | PromUintTest_nodeMemoryUsageRate                  |(((node_memory_MemTotal  - node_memory_MemFree - node_memory_Cached) / (node_memory_MemTotal)              |
 | PromUnitTest_nodeFileSystemRootfsUsageRate      | ((node_filesystem_size{fstype="rootfs",mountpoint="/"} - node_filesystem_free{fstype="rootfs",mountpoint="/"}) / node_filesystem_size{fstype="rootfs",mountpoint="/"} * 100) >75                                           |
+| ---                                               | ---                                            |
