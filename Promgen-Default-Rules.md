@@ -1,5 +1,7 @@
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Self-Test"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Promgen Rules</a>
 
+#### [Promgen Default Rules](https://github.com/benkungawscert1/Prom/wiki/Promgen-Default-Rules)
+#### [Promgen Status View --Grafana](https://github.com/benkungawscert1/Prom/wiki/Promgen-Status-in--Grafana)
 
 ## EDC-1 » EDC-1_svc-1 » P_1_1_Alertmanager
 | alert                                             | expr                                           |
