@@ -27,6 +27,15 @@ https://github.com/prometheus/mysqld_exporter/releases/
 ```
 https://petargitnik.github.io/blog/2018/01/07/how-to-install-mysql-exporter-for-prometheus-2.0-on-ubuntu-16.04
 
+# nginx-vts-exporter
+https://github.com/hnlq715/nginx-vts-exporter/releases
+``` shell
+# wget https://github.com/hnlq715/nginx-vts-exporter/releases/download/v0.10.3/nginx-vts-exporter-0.10.3.linux-amd64.tar.gz
+# tar -xvzf nginx-vts-exporter-0.10.3.linux-amd64.tar.gz
+# cd nginx-vts-exporter-0.10.3.linux-amd64
+```
+
+
 # grafana
 ``` shell
 # mkdir -p /var/lib/grafana
