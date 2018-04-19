@@ -1,7 +1,7 @@
 Prometheus Test Plan
 ## EDC-1 » EDC-1_svc-1 » P_1_1_Alertmanager
 | alert                                             | expr                                           |
-| :---                                              | :---                                            |
+| :---                                              | :---                                           |
 | PromUnitTest_alertmanagerConfigLastReloadState    | alertmanager_config_last_reload_successful !=1 |
 ## EDC-1 » EDC-1_svc-1 » P_1_1_Grafana
 
