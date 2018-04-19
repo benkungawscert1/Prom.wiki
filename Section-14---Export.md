@@ -17,7 +17,13 @@ https://github.com/oliver006/redis_exporter/releases/
 https://github.com/prometheus/mysqld_exporter/releases/
 
 ```shell mysqld-exporter
-docker run -d -p 9104:9104  --name mysqld-exporter -e DATA_SOURCE_NAME="USERNAME:PASSWORD@(localhost:3306)/DATABASE_TABLENAME" prom/mysqld-exporter
+# cd ~
+# wget https://github.com/prometheus/mysqld_exporter/releases/download/v0.10.0/mysqld_exporter-0.10.0.linux-amd64.tar.gz -O mysqld_exporter-0.10.0.linux-amd64.tar.gz
+
+#  tar -xvzf mysqld_exporter-0.10.0.linux-amd64.tar.gz
+#  cd mysqld_exporter-0.10.0.linux-amd64/
+# ./mysqld_exporter --config.my-cnf="/root/.my.cnf"
+
 ```
 
 
