@@ -4,4 +4,6 @@ Prometheus Test Plan
 | ---                                               | ---                                            |
 | PromUnitTest_alertmanagerConfigLastReloadState    | alertmanager_config_last_reload_successful !=1 |
 | PromUnitTest_grafanaInstanceStartTotal            | grafana_instance_start_total !=1               |
+| PromUintTest_nodeCpuUsageRate                     |  100- irate(node_cpu{mode="idle"}[5m])*100 >75               |
+| PromUnitTest_grafanaInstanceStartTotal            |  (((node_memory_MemTotal  - node_memory_MemFree - node_memory_Cached) / (node_memory_MemTotal)              |
 
