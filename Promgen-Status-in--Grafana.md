@@ -1,3 +1,4 @@
+<a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Self-Test"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Promgen Rules</a>
 
 [Promgen Status](http://10.16.1.100:3000/d/yYaI1AZiz/promserver19?refresh=5m&orgId=1)
 
