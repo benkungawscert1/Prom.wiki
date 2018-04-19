@@ -25,7 +25,7 @@ https://github.com/prometheus/mysqld_exporter/releases/
 # ./mysqld_exporter --config.my-cnf="/root/.my.cnf"
 
 ```
-
+https://petargitnik.github.io/blog/2018/01/07/how-to-install-mysql-exporter-for-prometheus-2.0-on-ubuntu-16.04
 
 # grafana
 ``` shell
