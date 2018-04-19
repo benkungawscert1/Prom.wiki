@@ -12,3 +12,10 @@ https://github.com/oliver006/redis_exporter/releases/
 # tar -xvzf redis_exporter-v0.17.2.linux-amd64.tar.gz
 # ./redis_exporter
 ```
+# grafana
+``` shell
+# mkdir -p /var/lib/grafana
+# docker run -d -v /var/lib/grafana  --name grafana-storage busybox:latest
+# docker run -d -p 3000:3000  --name=grafana  --volumes-from grafana-storage  grafana/grafana
+```
+
