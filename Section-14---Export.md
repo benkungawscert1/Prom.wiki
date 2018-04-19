@@ -12,6 +12,13 @@ https://github.com/oliver006/redis_exporter/releases/
 # tar -xvzf redis_exporter-v0.17.2.linux-amd64.tar.gz
 # ./redis_exporter
 ```
+# 
+
+```shell mysqld-exporter
+docker run -d -p 9104:9104  --name mysqld-exporter -e DATA_SOURCE_NAME="USERNAME:PASSWORD@(localhost:3306)/DATABASE_TABLENAME" prom/mysqld-exporter
+```
+
+
 # grafana
 ``` shell
 # mkdir -p /var/lib/grafana
