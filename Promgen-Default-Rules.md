@@ -5,9 +5,8 @@
 
 
 <table>
-  <tr>
-    <td>One</td>
-    <td>Two</td>
+  <tr>EDC-1 » EDC-1_svc-1 » P_1_1_Alertmanager
+    <td>One</td> <td>Two</td>
   </tr>
   <tr>
     <td colspan="2">Three</td>
