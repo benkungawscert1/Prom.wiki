@@ -6,7 +6,8 @@
 
 <table>
   <tr>EDC-1 » EDC-1_svc-1 » P_1_1_Alertmanager
-    <td>One</td> <td>Two</td>
+    <td>alert</td> <td>expr</td>
+    <td>PromUnitTest_alertmanagerConfigLastReloadState</td> <td>alertmanager_config_last_reload_successful !=1</td>
   </tr>
   <tr>
     <td colspan="2">Three</td>
