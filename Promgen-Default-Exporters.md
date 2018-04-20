@@ -5,7 +5,7 @@
 #### [Promgen Status View --Grafana](https://github.com/benkungawscert1/Prom/wiki/Promgen-Status-in--Grafana)
 
 
-| Exporter | Install|
+| Exporter Name | Install|
 | ---            | ---           |
 | 10.18.10.30    |None           |
 
