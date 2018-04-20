@@ -24,24 +24,16 @@
   <tr><th>#</th><th>alert name</th><th align="left">express</th></tr>
   <tr><td>1</td><td>PromUintTest_prometheusConfigLastReloadState</td> <td>prometheus_config_last_reload_successful !=1</td></tr>
 
+  <tr><th align="left" colspan="3">EDC-1 » EDC-1_svc-1 » P_1_1_Sql</th></tr>
+  <tr><th>#</th><th>alert name</th><th align="left">express</th></tr>
+  <tr><td>1</td><td>PromUintTest_mysqlUpState</td> <td>mysql_up !=1</td></tr>
+
+  <tr><th align="left" colspan="3">EDC-1 » EDC-1_svc-1 » P_1_1_Redis</th></tr>
+  <tr><th>#</th><th>alert name</th><th align="left">express</th></tr>
+  <tr><td>1</td><td>PromUnitTest_redisUpState</td> <td>redis_up !=1 </td></tr>
+
 </table>
 
-
-            
-## EDC-1 » EDC-1_svc-1 » P_1_1_Prometheus
-| alert                                             | expr                                            |
-| :---                                              | :---                                            |
-| PromUintTest_prometheusConfigLastReloadState      | prometheus_config_last_reload_successful !=1    |
-
-## EDC-1 » EDC-1_svc-1 » P_1_1_Sql
-| alert                                             | expr                                            |
-| :---                                              | :---                                            |
-| PromUintTest_mysqlUpState      | mysql_up !=1    |
-
-## EDC-1 » EDC-1_svc-1 » P_1_1_Redis
-| alert                                             | expr                                            |
-| :---                                              | :---                                            |
-| PromUnitTest_redisUpState                         | redis_up !=1                                    |
 
 
 
