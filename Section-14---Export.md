@@ -34,7 +34,10 @@ https://github.com/hnlq715/nginx-vts-exporter/releases
 # tar -xvzf nginx-vts-exporter-0.10.3.linux-amd64.tar.gz
 # cd nginx-vts-exporter-0.10.3.linux-amd64
 ```
-
+# blackbox_exporter
+https://github.com/prometheus/blackbox_exporter/releases
+``` shell
+```
 
 # grafana
 ``` shell
