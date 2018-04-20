@@ -37,6 +37,10 @@ https://github.com/hnlq715/nginx-vts-exporter/releases
 # blackbox_exporter
 https://github.com/prometheus/blackbox_exporter/releases
 ``` shell
+# wget https://github.com/prometheus/blackbox_exporter/releases/download/v0.12.0/blackbox_exporter-0.12.0.linux-amd64.tar.gz
+# tar -xvzf blackbox_exporter-0.12.0.linux-amd64.tar.gz
+# cd blackbox_exporter-0.12.0.linux-amd64/
+# ./blackbox_exporter --config.file="blackbox.yml"
 ```
 
 # grafana
