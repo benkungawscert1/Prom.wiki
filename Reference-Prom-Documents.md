@@ -9,6 +9,8 @@
 
 * [https://prometheus.io/docs/prometheus/latest/querying/functions/#functions](https://prometheus.io/docs/prometheus/latest/querying/functions/#functions)
 
+* [Prometheus TSDB metrics Alerting Questions](https://groups.google.com/forum/#!topic/prometheus-users/_ZMZnD8a4KU)
+
 
 
 
