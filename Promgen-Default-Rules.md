@@ -5,7 +5,7 @@
 
 
 <table>
-  <tr><th colspan="2"># EDC-1 » EDC-1_svc-1 » P_1_1_Alertmanager</th></tr>
+  <tr><th align="left" colspan="2"># EDC-1 » EDC-1_svc-1 » P_1_1_Alertmanager</th></tr>
   <tr><th>alert</th> <th>expr</th></tr>
   <tr><td >PromUnitTest_alertmanagerConfigLastReloadState</td> <td>alertmanager_config_last_reload_successful !=1</td>  
   
