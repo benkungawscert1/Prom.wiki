@@ -7,6 +7,6 @@
 
 | Exporter Name | Install|
 | ---            | ---           |
-| 10.18.10.30    |None           |
+| node-exporter    |![checked](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP)           |
 
 
