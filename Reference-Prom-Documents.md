@@ -7,6 +7,8 @@
 * [Sending email with the Alertmanager via Gmail ](https://www.robustperception.io/sending-email-with-the-alertmanager-via-gmail/n)
 * [Sign in using App Passwords ](https://support.google.com/accounts/answer/185833?hl=en)
 
+* [https://prometheus.io/docs/prometheus/latest/querying/functions/#functions](https://prometheus.io/docs/prometheus/latest/querying/functions/#functions)
+
 
 
 
