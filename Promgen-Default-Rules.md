@@ -8,8 +8,6 @@
 | :---                                              | :---                                           |
 | PromUnitTest_alertmanagerConfigLastReloadState    | alertmanager_config_last_reload_successful !=1 |
 |EDC-1 » EDC-1_svc-1 » P_1_1_Grafana |
-| alert                                             | expr                                           |
-| :---                                              | :---                                           |
 | PromUnitTest_grafanaInstanceStartTotal            | grafana_instance_start_total !=1               |
 
 ## EDC-1 » EDC-1_svc-1 » P_1_1_Grafana
