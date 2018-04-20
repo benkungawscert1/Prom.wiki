@@ -7,6 +7,6 @@
 
 | Exporter Name | Install|
 | ---            | ---           |
-| node-exporter    |![checked](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP)           |
+| node-exporter    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">|
 
 
