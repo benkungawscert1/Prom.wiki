@@ -5,11 +5,12 @@
 
 
 <table>
-  <tr><th>alert</th> <th>expr</th></tr>
   <tr><td colspan="2">EDC-1 » EDC-1_svc-1 » P_1_1_Alertmanager</td></tr>
+  <tr><th>alert</th> <th>expr</th></tr>
   <tr><td >PromUnitTest_alertmanagerConfigLastReloadState</td> <td>alertmanager_config_last_reload_successful !=1</td>  
   
   <tr><td colspan="2">EDC-1 » EDC-1_svc-1 » P_1_1_Grafana</td></tr>
+  <tr><th>alert</th> <th>expr</th></tr>
   <tr><td>PromUnitTest_grafanaInstanceStartTotal</td> <td>rafana_instance_start_total !=1 </td>  
 
 
