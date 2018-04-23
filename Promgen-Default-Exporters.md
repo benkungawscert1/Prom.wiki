@@ -14,6 +14,14 @@
 | blackbox_exporter    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">|
 | cAdvisor    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">|
 
+#Native metric
+
+| Native metric    | target added       |
+| ---              | ---           |
+| Prometheus       | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">           |
+| Alertmanager       | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">           |
+| Grafana       | <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">           |
+
 
 
 
