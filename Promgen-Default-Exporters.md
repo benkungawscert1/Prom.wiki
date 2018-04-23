@@ -12,7 +12,7 @@
 | mysqld_exporter    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">|
 | nginx-vts-exporter    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzqSCBXTJz4vYw7XIkEpUGeuh8JUVrIvtglceTE7zz9sZWXfox" align="top" height="18" width="18">|
 | blackbox_exporter    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">|
-| cAdvisor    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzqSCBXTJz4vYw7XIkEpUGeuh8JUVrIvtglceTE7zz9sZWXfox" align="top" height="18" width="18">|
+| cAdvisor    |<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8CK-7G1lCN9o1wu8PiLMrERyowYHCpovSxAsq1OB-bOo7tCP" align="top" height="18" width="18">|
 
 
 
