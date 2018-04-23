@@ -13,6 +13,7 @@
 
 * [https://engineering.linecorp.com/ja/blog/detail/238](https://engineering.linecorp.com/ja/blog/detail/238)
 * [https://engineering.linecorp.com/en/blog/detail/238](https://engineering.linecorp.com/en/blog/detail/238)
+* [https://line.github.io/promgen/_modules/promgen/notification/email.html#NotificationEmail](https://line.github.io/promgen/_modules/promgen/notification/email.html#NotificationEmail)
 
 
 
