@@ -12,7 +12,7 @@
 * [Prometheus TSDB metrics Alerting Questions](https://groups.google.com/forum/#!topic/prometheus-users/_ZMZnD8a4KU)
 
 * [https://engineering.linecorp.com/ja/blog/detail/238](https://engineering.linecorp.com/ja/blog/detail/238)
-
+* [https://engineering.linecorp.com/en/blog/detail/238](https://engineering.linecorp.com/en/blog/detail/238)
 
 
 
