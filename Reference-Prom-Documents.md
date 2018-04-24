@@ -14,6 +14,10 @@
 * [https://engineering.linecorp.com/ja/blog/detail/238](https://engineering.linecorp.com/ja/blog/detail/238)
 * [https://engineering.linecorp.com/en/blog/detail/238](https://engineering.linecorp.com/en/blog/detail/238)
 * [https://line.github.io/promgen/_modules/promgen/notification/email.html#NotificationEmail](https://line.github.io/promgen/_modules/promgen/notification/email.html#NotificationEmail)
+# Prometheus
+## CONFIGURATION
+### relabel_config
+* [https://prometheus.io/docs/prometheus/latest/configuration/configuration/#%3Crelabel_config%3E](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#%3Crelabel_config%3E)
 
 
 
