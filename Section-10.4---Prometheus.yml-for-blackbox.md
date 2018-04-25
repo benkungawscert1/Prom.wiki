@@ -9,3 +9,9 @@
 ##### [ Section 10.3 - Prometheus.yml for alertmanager](https://github.com/benkungawscert1/Prom/wiki/Section-10.3---Prometheus.yml-for-alertmanager)
 
 ##### <img src="https://github.com/benkungawscert1/webhook1/blob/master/point_images.png" align="top" height="18" width="18"></a>[ Section 10.4 - Prometheus.yml for blackbox](https://github.com/benkungawscert1/Prom/wiki/Section-10.4---Prometheus.yml-for-blackbox)
+
+# Prometheus configuration file
+## Using file_sd_configs to address the target file
+``` shell
+#vi /usr/local/prometheus/prometheus.yml
+```
