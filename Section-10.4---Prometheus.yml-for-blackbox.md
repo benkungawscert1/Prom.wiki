@@ -11,7 +11,15 @@
 ##### <img src="https://github.com/benkungawscert1/webhook1/blob/master/point_images.png" align="top" height="18" width="18"></a>[ Section 10.4 - Prometheus.yml for blackbox](https://github.com/benkungawscert1/Prom/wiki/Section-10.4---Prometheus.yml-for-blackbox)
 
 # Prometheus configuration file
-## Using file_sd_configs to address the target file
+## Using file_sd_configs to address the blackbox file
 ``` shell
 #vi /usr/local/prometheus/prometheus.yml
+  - job_name: 'Blackbox'
+    scheme: http
+    metrics_path: /probe
+    params:
+     module: [http_2xx]
+    file_sd_configs:
+     - files:
+       - "/usr/local/prometheus/rules/promgen.blackbox.json"
 ```
