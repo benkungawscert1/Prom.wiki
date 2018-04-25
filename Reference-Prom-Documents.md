@@ -2,9 +2,6 @@
 #### [ [Promgen: Installation Binary Method ](https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method---binary)|[Promgen: Self Test](https://github.com/benkungawscert1/Prom/wiki/Promgen-Self-Test) ]
 
 
-* [Sending email with the Alertmanager via Gmail ](https://www.robustperception.io/sending-email-with-the-alertmanager-via-gmail/n)
-* [Sign in using App Passwords ](https://support.google.com/accounts/answer/185833?hl=en)
-
 
 
 
@@ -25,11 +22,13 @@
 ## FUNCTIONS
 * [https://prometheus.io/docs/prometheus/latest/querying/functions/#functions](https://prometheus.io/docs/prometheus/latest/querying/functions/#functions)
 
-
 ## CONFIGURATION
 ### relabel_config
 * [https://prometheus.io/docs/prometheus/latest/configuration/configuration/#%3Crelabel_config%3E](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#%3Crelabel_config%3E)
 
 
+# Alertmanager
+* [Sending email with the Alertmanager via Gmail ](https://www.robustperception.io/sending-email-with-the-alertmanager-via-gmail/n)
+* [Sign in using App Passwords ](https://support.google.com/accounts/answer/185833?hl=en)
 
 
