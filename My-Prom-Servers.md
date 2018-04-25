@@ -1,3 +1,6 @@
+<a href="https://github.com/benkungawscert1/Prom/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Wiki Prom Home</a>
+&gt;&gt; <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Self-Test">Promgen Rules</a>
+
 Welcome to the Prom wiki!
 # Prom 10.16.1.98 （公用）
 [Promgen v0.27](http://10.16.1.98) 
