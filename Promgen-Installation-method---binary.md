@@ -1,3 +1,4 @@
+<a href="https://github.com/benkungawscert1/Prom/wiki"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Wiki Prom Home</a>
 <a href="https://github.com/benkungawscert1/Prom/wiki/Promgen-Installation-method---binary"><img src="https://github.com/benkungawscert1/webhook1/blob/master/home.png" align="top" height="18" width="18">Promgen</a>
 
 ### <img src="https://github.com/benkungawscert1/webhook1/blob/master/section_icon.png" align="top" height="18" width="18"></a>Promegen Installation
