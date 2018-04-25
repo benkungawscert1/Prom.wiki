@@ -1,8 +1,5 @@
 
-* [Promgen Installation Guide (CentOS 7) #34](https://github.com/line/promgen/issues/34)
-* [promgen compose #41](https://github.com/line/promgen/issues/41)
-* [docker-compose.yml ](https://github.com/line/promgen/blob/master/docker-compose.yml)
-* [Promgen Documentation ](https://media.readthedocs.org/pdf/promgen/latest/promgen.pdf)
+
 * [https://github.com/line/promgen ](https://github.com/line/promgen)
 * [Sending email with the Alertmanager via Gmail ](https://www.robustperception.io/sending-email-with-the-alertmanager-via-gmail/n)
 * [Sign in using App Passwords ](https://support.google.com/accounts/answer/185833?hl=en)
@@ -17,11 +14,12 @@
 
 
 # Promgen
-* [https://line.github.io/promgen/_modules/promgen/notification/email.html#NotificationEmail](https://line.github.io/promgen/_modules/promgen/notification/email.html#NotificationEmail)
-
-## monitoring-docker-services-with-prometheus
-[https://www.ctl.io/developers/blog/post/monitoring-docker-services-with-prometheus](https://www.ctl.io/developers/blog/post/monitoring-docker-services-with-prometheus)
-
+* [NotificationEmail](https://line.github.io/promgen/_modules/promgen/notification/email.html#NotificationEmail)
+* [monitoring-docker-services-with-prometheus](https://www.ctl.io/developers/blog/post/monitoring-docker-services-with-prometheus)
+* [Promgen Installation Guide (CentOS 7) #34](https://github.com/line/promgen/issues/34)
+* [promgen compose #41](https://github.com/line/promgen/issues/41)
+* [docker-compose.yml ](https://github.com/line/promgen/blob/master/docker-compose.yml)
+* [Promgen Documentation ](https://media.readthedocs.org/pdf/promgen/latest/promgen.pdf)
 # Prometheus
 ## CONFIGURATION
 ### relabel_config
