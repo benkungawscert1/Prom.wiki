@@ -35,3 +35,5 @@
 * [Sign in using App Passwords ](https://support.google.com/accounts/answer/185833?hl=en)
 
 
+#regex
+* [https://docs.pexip.com/admin/regex_reference.htm](https://docs.pexip.com/admin/regex_reference.htm)
