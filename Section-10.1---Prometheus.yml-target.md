@@ -12,6 +12,7 @@
 
 
 # Prometheus configuration file
+## Using file_sd_configs to address the target file
 ``` shell
 #vi /usr/local/prometheus/prometheus.yml
 
@@ -23,6 +24,28 @@ scrape_configs:
       - files:
         - "/usr/local/prometheus/prometheus/rules/promgen.target.json"
 ```
+## Using relabel_configs for adding alertmanager labels
+``` shell
+scrape_configs:
+  # The job name is added as a label `job=<job_name>` to any timeseries scraped from this config.
+
+  - job_name: 'Target'
+    file_sd_configs:
+      - files:
+        - "/usr/local/prometheus/rules/promgen.target.json"
+    relabel_configs:
+      - source_labels: [__address__]
+        regex: ^(.*):\d+$
+        target_label: IP
+        replacement: $1
+      - source_labels: [__address__]
+        regex: ^(.*):\d+$
+        target_label: Hostname
+        replacement: $1
+
+```
+
+
 # Promgen add a farm
 ![https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_add_farm.png](https://github.com/benkungawscert1/webhook1/blob/master/promgen_027_web_add_farm.png)
 # Prometheus targets
