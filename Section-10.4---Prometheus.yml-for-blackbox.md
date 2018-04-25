@@ -23,3 +23,74 @@
      - files:
        - "/usr/local/prometheus/rules/promgen.blackbox.json"
 ```
+
+Using relabel_configs for adding alertmanager labels
+``` shell
+#vi /usr/local/prometheus/prometheus.yml
+  - job_name: 'Blackbox'
+    scheme: http
+    metrics_path: /probe
+    params:
+     module: [http_2xx]
+    file_sd_configs:
+     - files:
+       - "/usr/local/prometheus/rules/promgen.blackbox.json"
+    relabel_configs:
+      - source_labels: [__address__]
+        regex: (.*)(:80)?
+        target_label: __param_target
+        replacement: ${1}
+      - source_labels: [__param_target]
+        regex: (.*)
+        target_label: instance
+        replacement: ${1}
+      - source_labels: []
+        regex: .*
+        target_label: __address__
+        replacement: localhost:9115  # Blackbox exporter.
+      #LAB-IP MATCH ADDR:PORT
+      - source_labels: [__param_target]
+        regex: http://(.*):\d+$
+        target_label: IP
+        replacement: $1
+      - source_labels: [__param_target]
+        regex: https://(.*):\d+$
+        target_label: IP
+        replacement: $1
+      #LAB-Hostname MATCH ADDR:PORT
+      - source_labels: [__param_target]
+        regex: http://(.*):\d+$
+        target_label: Hostname
+        replacement: $1
+      - source_labels: [__param_target]
+        regex: https://(.*):\d+$
+        target_label: Hostname
+        replacement: $1
+
+       #LAB-IP MATCH ADDR/STRING
+      - source_labels: [__param_target]
+        #regex: http://(.*)/
+        regex: http://(.*)/[a-zA-Z]+\W.*$
+        target_label: IP
+        replacement: $1
+
+      - source_labels: [__param_target]
+        #regex: http://(.*)/
+        regex: https://(.*)/[a-zA-Z]+\W.*$
+        target_label: IP
+        replacement: $1
+
+       #LAB-Hostname MATCH ADDR/STRING
+      - source_labels: [__param_target]
+        #regex: http://(.*)/
+        regex: http://(.*)/[a-zA-Z]+\W.*$
+        target_label: Hostname
+        replacement: $1
+
+      - source_labels: [__param_target]
+        #regex: http://(.*)/
+        regex: https://(.*)/[a-zA-Z]+\W.*$
+        target_label: Hostname
+        replacement: $1
+
+```
