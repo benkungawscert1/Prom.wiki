@@ -5,7 +5,7 @@ Welcome to the Prom wiki!
 #### [[https://github.com/benkungawscert1/webhook1/blob/master/promgen_phsu_model_20180329.png|alt=octocat]]
 
 ### Promgen References
-#### [ [Promgen: Test Server Links](https://github.com/benkungawscert1/Prom/wiki/Prom-Server-Links) | [Promgen: Documents](https://github.com/benkungawscert1/Prom/wiki/Reference-Prom-Documents) ]
+#### [ [Promgen: Test Server Links](https://github.com/benkungawscert1/Prom/wiki/My-Prom-Servers) | [Promgen: Documents](https://github.com/benkungawscert1/Prom/wiki/Reference-Prom-Documents) ]
 
 
 
