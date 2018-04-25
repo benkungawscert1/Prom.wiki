@@ -1,15 +1,9 @@
 
 
-* [https://github.com/line/promgen ](https://github.com/line/promgen)
 * [Sending email with the Alertmanager via Gmail ](https://www.robustperception.io/sending-email-with-the-alertmanager-via-gmail/n)
 * [Sign in using App Passwords ](https://support.google.com/accounts/answer/185833?hl=en)
 
-* [https://prometheus.io/docs/prometheus/latest/querying/functions/#functions](https://prometheus.io/docs/prometheus/latest/querying/functions/#functions)
 
-* [Prometheus TSDB metrics Alerting Questions](https://groups.google.com/forum/#!topic/prometheus-users/_ZMZnD8a4KU)
-
-* [https://engineering.linecorp.com/ja/blog/detail/238](https://engineering.linecorp.com/ja/blog/detail/238)
-* [https://engineering.linecorp.com/en/blog/detail/238](https://engineering.linecorp.com/en/blog/detail/238)
 
 
 
@@ -20,7 +14,14 @@
 * [promgen compose #41](https://github.com/line/promgen/issues/41)
 * [docker-compose.yml ](https://github.com/line/promgen/blob/master/docker-compose.yml)
 * [Promgen Documentation ](https://media.readthedocs.org/pdf/promgen/latest/promgen.pdf)
+* [https://engineering.linecorp.com/en/blog/detail/238](https://engineering.linecorp.com/en/blog/detail/238)
+* [https://github.com/line/promgen ](https://github.com/line/promgen)
+
 # Prometheus
+* [https://prometheus.io/docs/prometheus/latest/querying/functions/#functions](https://prometheus.io/docs/prometheus/latest/querying/functions/#functions)
+
+* [Prometheus TSDB metrics Alerting Questions](https://groups.google.com/forum/#!topic/prometheus-users/_ZMZnD8a4KU)
+
 ## CONFIGURATION
 ### relabel_config
 * [https://prometheus.io/docs/prometheus/latest/configuration/configuration/#%3Crelabel_config%3E](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#%3Crelabel_config%3E)
