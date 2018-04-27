@@ -34,12 +34,12 @@
 
 #### promgen email testing
 
-''' shell
+``` shell
 cp -r /root/promgen/promgen/tests/examples  /usr/lib/python3.6/site-packages/promgen-0.27.dev0-py3.6.egg/promgen/tests
 
 
 curl http://localhost:9090/api/v1/alertmanagers
 curl http://10.16.1.100:9093/api/v1/alerts
-'''
+```
 
 
