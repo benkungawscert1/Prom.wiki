@@ -9,6 +9,16 @@
 <br>[Prometheus v2.2.1](http://10.16.1.98:9090)
 <br>[Promgen](http://10.16.1.98:9093)
 <br>[Grafana](http://10.16.1.98:3000)
+
+# Prom 10.16.1.100 @promgen19（測試用：二進安裝）
+| Prom Item  | Link | Version
+| ------------- | -------------            | ------------- |
+| Promgen       | http://10.16.1.100       | v0.27         |
+| Prometheus    | http://10.16.1.100:9090  | v2.1.0        |
+| Alertmanager  | http://10.16.1.100:9093  | v2.1.0        |
+| Grafana       | http://10.16.1.100:3000  | N/A           |
+
+
 # Prom 10.16.1.101 @promgen14（測試用：二進安裝）
 | Prom Item  | Link | Version
 | ------------- | -------------            | ------------- |
