@@ -69,7 +69,7 @@ MariaDB [promset]> describe promset_m_clause;
 | clause   | longtext     | NO   |     | NULL    |                |
 +----------+--------------+------+-----+---------+----------------+
 
-	MariaDB [promset]> describe promset_m_duration;
+MariaDB [promset]> describe promset_m_duration;
 +----------+--------------+------+-----+---------+----------------+
 | Field    | Type         | Null | Key | Default | Extra          |
 +----------+--------------+------+-----+---------+----------------+
