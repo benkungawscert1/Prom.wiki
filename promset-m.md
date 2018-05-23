@@ -74,7 +74,8 @@ MariaDB [promset]> describe promset_m_duration;
 | Field    | Type         | Null | Key | Default | Extra          |
 +----------+--------------+------+-----+---------+----------------+
 | id       | int(11)      | NO   | PRI | NULL    | auto_increment |
-| clause   | varchar(128) | NO   |     | NULL    |                |
+| duration | varchar(128) | NO   |     | NULL    |                |
 +----------+--------------+------+-----+---------+----------------+
+
 
 ```
