@@ -47,8 +47,7 @@ https://github.com/prometheus/blackbox_exporter/releases
 https://github.com/martinlindhe/wmi_exporter
 ``` shell
 C:\Users\Administrator\Downloads\wmi_exporter-amd64>
-.\wmi_exporter.exe  --collectors.enabled="cpu,cs,logical_disk,net,os,service,system" --collector.service.ser
-vices-where "Name='wmi_exporter'"
+.\wmi_exporter.exe  --collectors.enabled="cpu,cs,logical_disk,net,os,service,system" --collector.service.services-where "Name='wmi_exporter'"
 ```
 
 # grafana
